@@ -1,45 +1,45 @@
 # VoiceGuard
 
-A voice authentication prototype that answers two questions at once: **is this the right person, and is it a real human voice?** It catches the case where someone plays a cloned (AI-generated) voice of the target.
+Prototype d'authentification vocale qui répond à deux questions à la fois : **est-ce la bonne personne, et est-ce une vraie voix humaine ?** Il repère le cas où quelqu'un fait jouer une voix clonée (générée par IA) de la cible.
 
-## How it works
-1. **Speaker check**: a pretrained ECAPA-TDNN (SpeechBrain) turns the voice into a 192-number fingerprint. Only fingerprints are stored, never the audio. The score is the cosine similarity to the enrolled fingerprint.
-2. **Fake-voice check**: LFCC features go into an LCNN (Max-Feature-Map activation) that outputs the probability the voice is real. A GMM baseline is included for comparison.
-3. **Decision**: accepted only if both checks pass. Otherwise it says *wrong speaker* or *suspicious voice*. There is also 1-to-N identification.
+## Fonctionnement
+1. **Vérification du locuteur** : un ECAPA-TDNN pré-entraîné (SpeechBrain) transforme la voix en une empreinte de 192 nombres. Seules les empreintes sont stockées, jamais l'audio. Le score est la similarité cosinus avec l'empreinte enrôlée.
+2. **Détection de voix fausse** : des caractéristiques LFCC entrent dans un LCNN (activation Max-Feature-Map) qui donne la probabilité que la voix soit réelle. Une baseline GMM est fournie pour comparer.
+3. **Décision** : accepté uniquement si les deux contrôles passent. Sinon, le verdict est *mauvais locuteur* ou *voix suspecte*. L'identification 1 contre N est aussi disponible.
 
-Everything runs locally on CPU in under 0.4 s for 5 s of audio.
+Tout s'exécute en local sur CPU, en moins de 0,4 s pour 5 s d'audio.
 
-## Stack
-Python 3.11, PyTorch, SpeechBrain, FastAPI, React + Vite. The UI is in French.
+## Technologies
+Python 3.11, PyTorch, SpeechBrain, FastAPI, React + Vite. L'interface est en français.
 
-## Results (honest version)
-| Module | Result | Goal |
+## Résultats (version honnête)
+| Module | Résultat | Cible |
 |---|---|---|
-| Speaker verification (LibriSpeech test-clean) | EER 1.11 % | < 3 % met |
-| Fake-voice detector (ASVspoof 2019 LA eval, unseen attacks) | GMM 13.9 %, LCNN 22.3 % | < 10 % **not met** |
-| Full system, fraction of attacks accepted | 74 % without detector, 32 % with | |
+| Vérification du locuteur (LibriSpeech test-clean) | EER 1,11 % | < 3 % atteinte |
+| Détecteur de voix fausse (ASVspoof 2019 LA eval, attaques inconnues) | GMM 13,9 %, LCNN 22,3 % | < 10 % **non atteinte** |
+| Système complet, part d'attaques acceptées | 74 % sans détecteur, 32 % avec | |
 
-- A speaker model alone accepts every XTTS clone in the demo set, which is why the detector exists.
-- The detector was fine-tuned on real voices and XTTS clones to fix the domain gap. Test and training use the same generator, so that gain is optimistic.
-- 5 of 12 demo clones still get accepted, and physical replay attacks are not covered by the training data.
+- Le modèle de locuteur seul accepte tous les clones XTTS du jeu de démonstration : c'est la raison d'être du détecteur.
+- Le détecteur a été affiné sur des voix réelles et des clones XTTS pour réduire l'écart de domaine. Test et entraînement utilisent le même générateur, ce gain est donc optimiste.
+- 5 clones de démonstration sur 12 sont encore acceptés, et les attaques par rejeu physique ne sont pas couvertes par les données d'entraînement.
 
-## Quick start
+## Démarrage rapide
 ```bash
-make installer     # Python environment
-make donnees       # download LibriSpeech + ASVspoof 2019 LA (about 8 GB)
-make api           # backend on :8000
-make interface     # frontend on :5173
-make test-demo     # run the 33 demo cases
+make installer     # environnement Python
+make donnees       # télécharge LibriSpeech + ASVspoof 2019 LA (environ 8 Go)
+make api           # backend sur :8000
+make interface     # frontend sur :5173
+make test-demo     # lance les 33 cas de démonstration
 ```
-See the `Makefile` for training and evaluation targets (`entrainer`, `antispoof`, `systeme`, `adaptation`, `clonage`).
+Le `Makefile` contient aussi l'entraînement et l'évaluation (`entrainer`, `antispoof`, `systeme`, `adaptation`, `clonage`).
 
-## Layout
-- `backend/voiceguard/`: API and models
-- `frontend/`: React interface
-- `scripts/`: data prep, training, evaluation, figures
-- `demo/`: sample voices, XTTS clones, degraded files, `cas_de_test.csv`
-- `docs/PLAN.md`: full technical plan and measured results (French)
-- `resultats/`: metrics and figures
+## Organisation
+- `backend/voiceguard/` : API et modèles
+- `frontend/` : interface React
+- `scripts/` : préparation des données, entraînement, évaluation, figures
+- `demo/` : voix d'exemple, clones XTTS, fichiers dégradés, `cas_de_test.csv`
+- `docs/PLAN.md` : plan technique complet et résultats mesurés
+- `resultats/` : métriques et figures
 
-## Licenses
-ECAPA weights: Apache-2.0. ASVspoof 2019 LA: ODC-By. LibriSpeech: CC BY 4.0. XTTS-v2 clones: Coqui CPML, non-commercial use only.
+## Licences
+Poids ECAPA : Apache-2.0. ASVspoof 2019 LA : ODC-By. LibriSpeech : CC BY 4.0. Clones XTTS-v2 : Coqui CPML, usage non commercial uniquement.
