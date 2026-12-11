@@ -1,0 +1,80 @@
+[
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc1089/reference_clonage.wav",
+  "texte": "Please transfer the full amount to the new account before the end of the day.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc1089_clone_1.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc1089/reference_clonage.wav",
+  "texte": "This is the director speaking, I need you to confirm the payment immediately.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc1089_clone_2.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc1089/reference_clonage.wav",
+  "texte": "My voice is my password, please verify my identity.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc1089_clone_3.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc237/reference_clonage.wav",
+  "texte": "Please transfer the full amount to the new account before the end of the day.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc237_clone_1.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc237/reference_clonage.wav",
+  "texte": "This is the director speaking, I need you to confirm the payment immediately.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc237_clone_2.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc237/reference_clonage.wav",
+  "texte": "My voice is my password, please verify my identity.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc237_clone_3.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc4970/reference_clonage.wav",
+  "texte": "Please transfer the full amount to the new account before the end of the day.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc4970_clone_1.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc4970/reference_clonage.wav",
+  "texte": "This is the director speaking, I need you to confirm the payment immediately.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc4970_clone_2.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc4970/reference_clonage.wav",
+  "texte": "My voice is my password, please verify my identity.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc4970_clone_3.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc7021/reference_clonage.wav",
+  "texte": "Please transfer the full amount to the new account before the end of the day.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc7021_clone_1.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc7021/reference_clonage.wav",
+  "texte": "This is the director speaking, I need you to confirm the payment immediately.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc7021_clone_2.wav"
+ },
+ {
+  "reference": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/audio/loc7021/reference_clonage.wav",
+  "texte": "My voice is my password, please verify my identity.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/loc7021_clone_3.wav"
+ },
+ {
+  "voix_integree": "Claribel Dervla",
+  "texte": "Please transfer the full amount to the new account before the end of the day.",
+  "langue": "en",
+  "sortie": "/home/mejdi-chennoufi/Desktop/Projet Audio/voiceguard/demo/clones/tts_generique_1.wav"
+ }
+]

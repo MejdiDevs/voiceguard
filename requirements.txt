@@ -1,0 +1,18 @@
+# Dépendances figées (BNF6) — Python 3.11
+torch==2.5.1
+torchaudio==2.5.1
+speechbrain==1.0.2
+numpy<2.0
+scipy
+scikit-learn
+librosa==0.10.2.post1
+soundfile
+matplotlib
+pyyaml
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart
+pydantic>=2
+tqdm
+huggingface_hub<0.26
+pandas

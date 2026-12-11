@@ -1,0 +1,20 @@
+# environments
+.venv/
+.venv-clone/
+node_modules/
+__pycache__/
+*.pyc
+# big data and downloads (re-created by `make donnees`)
+data/
+# pretrained ECAPA weights (downloaded automatically)
+models/ecapa/
+# build output, logs, heavy score dumps
+frontend/dist/
+resultats/*.log
+resultats/*.npz
+# personal voice recordings
+demo/audio/moi/
+# editor / OS
+.DS_Store
+.idea/
+.vscode/

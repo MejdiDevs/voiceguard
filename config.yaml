@@ -1,0 +1,31 @@
+# Configuration centrale de VoiceGuard (BNF6) — tout se règle ici.
+graine: 1234
+audio:
+  frequence: 16000          # Hz, fréquence de travail
+  duree_min_s: 1.0          # en dessous : enregistrement refusé
+  duree_max_s: 30.0         # au-delà : tronqué
+  rms_cible: 0.1            # normalisation d'amplitude (RMS)
+  vad:
+    fenetre_ms: 25
+    pas_ms: 10
+    seuil_db_sous_max: 35   # trames à plus de 35 dB sous le maximum = silence
+    marge_ms: 60            # marge conservée autour de la parole
+verification:
+  modele: speechbrain/spkrec-ecapa-voxceleb
+  dossier_modele: models/ecapa
+  dimension: 192
+  seuil: 0.32               # point EER sur LibriSpeech test-clean (scripts/evaluer_verification.py)
+  nb_min_enrolement: 3
+  nb_max_enrolement: 5
+antispoof:
+  poids: models/lcnn.pt
+  lfcc:
+    n_fft: 512
+    fenetre: 400
+    pas: 160
+    n_filtres: 60
+    n_coeffs: 20
+  trames: 400               # ~4 s
+  seuil: 0.17               # P(voix réelle) minimale
+stockage:
+  fichier_empreintes: data/empreintes.json

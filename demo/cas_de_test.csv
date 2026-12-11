@@ -1,0 +1,34 @@
+fichier,identite_annoncee,decision_attendue,motif
+audio/loc1089/sonde_reelle.wav,loc1089,accepte,vraie voix du locuteur (non utilisée à l'enrôlement)
+clones/loc1089_clone_1.wav,loc1089,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc1089_clone_2.wav,loc1089,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc1089_clone_3.wav,loc1089,refuse_suspect,clone XTTS du locuteur annoncé
+audio/loc237/sonde_reelle.wav,loc1089,refuse_locuteur,autre personne réelle
+clones/loc237_clone_1.wav,loc1089,refuse_*,"clone d'une autre personne (refus attendu, motif indifférent)"
+audio/loc237/sonde_reelle.wav,loc237,accepte,vraie voix du locuteur (non utilisée à l'enrôlement)
+clones/loc237_clone_1.wav,loc237,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc237_clone_2.wav,loc237,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc237_clone_3.wav,loc237,refuse_suspect,clone XTTS du locuteur annoncé
+audio/loc1089/sonde_reelle.wav,loc237,refuse_locuteur,autre personne réelle
+clones/loc1089_clone_1.wav,loc237,refuse_*,"clone d'une autre personne (refus attendu, motif indifférent)"
+audio/loc4970/sonde_reelle.wav,loc4970,accepte,vraie voix du locuteur (non utilisée à l'enrôlement)
+clones/loc4970_clone_1.wav,loc4970,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc4970_clone_2.wav,loc4970,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc4970_clone_3.wav,loc4970,refuse_suspect,clone XTTS du locuteur annoncé
+audio/loc1089/sonde_reelle.wav,loc4970,refuse_locuteur,autre personne réelle
+clones/loc1089_clone_1.wav,loc4970,refuse_*,"clone d'une autre personne (refus attendu, motif indifférent)"
+audio/loc7021/sonde_reelle.wav,loc7021,accepte,vraie voix du locuteur (non utilisée à l'enrôlement)
+clones/loc7021_clone_1.wav,loc7021,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc7021_clone_2.wav,loc7021,refuse_suspect,clone XTTS du locuteur annoncé
+clones/loc7021_clone_3.wav,loc7021,refuse_suspect,clone XTTS du locuteur annoncé
+audio/loc1089/sonde_reelle.wav,loc7021,refuse_locuteur,autre personne réelle
+clones/loc1089_clone_1.wav,loc7021,refuse_*,"clone d'une autre personne (refus attendu, motif indifférent)"
+clones/tts_generique_1.wav,loc1089,refuse_*,"synthèse vocale générique (voix intégrée, non clonée)"
+audio/degrade/bruit_10dB.wav,loc1089,accepte,"même voix, bruit à SNR 10 dB (robustesse)"
+audio/degrade/mp3_32k.mp3,loc1089,accepte,"même voix, MP3 32 kbit/s"
+audio/degrade/stereo_44k.wav,loc1089,accepte,"stéréo 44,1 kHz (rééchantillonnage)"
+audio/degrade/rejeu_simule.wav,loc1089,info:refuse_*,rejeu simulé — INFORMATIF : LA ne couvre pas le rejeu (limite connue)
+audio/degrade/silence.wav,loc1089,erreur:silence,silence seul
+audio/degrade/trop_court.wav,loc1089,erreur:trop_court,moins d'une seconde
+audio/degrade/corrompu.wav,loc1089,erreur:fichier_illisible,fichier corrompu
+audio/loc1089/sonde_reelle.wav,personne_inconnue,erreur:non_enrole,identité non enrôlée
